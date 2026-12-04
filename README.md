@@ -36,4 +36,16 @@ This repository contains project datasets, SQL queries, Excel analysis, and dash
 **Project Type:** Data Analytics  
 **Domain:** Crowdfunding  
 **Tools:** Excel | SQL | Power BI | Tableau
+## Download Project Files
 
+The complete project files, including Excel workbook, Power BI dashboard and Tableau workbook, are available here:
+
+📂 ## Download Project Files
+
+The complete project files, including Excel workbook, Power BI dashboard and Tableau workbook, are available here:
+
+📂 https://drive.google.com/drive/folders/1domxTSl3pfZg9nDuPdX2KKq2TQ9c8ees?usp=sharing
+
+**Note:** Access is provided for viewing and downloading project materials.
+
+**Note:** Access is provided for viewing and downloading project materials.
