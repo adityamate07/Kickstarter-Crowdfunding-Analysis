@@ -42,6 +42,9 @@ This repository contains project datasets, SQL queries, Excel analysis, and dash
 The complete project files, including Excel workbook, Power BI dashboard and Tableau workbook, are available here:
 
 📂 https://drive.google.com/drive/folders/1domxTSl3pfZg9nDuPdX2KKq2TQ9c8ees?usp=sharing
+### Excel Dashboard
+
+[Download Kickstarter Excel Dashboard](https://drive.google.com/uc?export=download&id=1vE35OrO-4C0GuDYIWW6c-AePu5tyNymO)
 
 **Note:** Access is provided for viewing and downloading project materials.
 
